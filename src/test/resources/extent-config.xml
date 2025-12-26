@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+
+        <!-- Report title (browser tab) -->
+        <documentTitle>Automation Test Report</documentTitle>
+
+        <!-- Report name (shown on page) -->
+        <reportName>API Automation Results</reportName>
+
+        <!-- Theme: standard or dark -->
+        <theme>standard</theme>
+
+        <!-- Encoding -->
+        <encoding>UTF-8</encoding>
+
+        <!-- Timestamp format -->
+        <timeStampFormat>dd-MM-yyyy HH:mm:ss</timeStampFormat>
+
+    </configuration>
+</extentreports>
